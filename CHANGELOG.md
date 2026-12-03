@@ -1,3 +1,5 @@
+## [1.1.42](https://github.com/karijndt/denteuling.com/compare/v1.1.41...v1.1.42) (2026-12-03)
+
 ## [1.1.41](https://github.com/karijndt/denteuling.com/compare/v1.1.40...v1.1.41) (2026-11-25)
 
 ## [1.1.40](https://github.com/karijndt/denteuling.com/compare/v1.1.39...v1.1.40) (2026-11-19)
